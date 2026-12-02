@@ -1068,7 +1068,7 @@
 
       .giving-panel {
         display: grid;
-        grid-template-columns: minmax(0, 11fr) minmax(0, 9fr);
+        grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
         align-items: center;
         gap: clamp(16px, 3vw, 36px);
         margin-top: 12px;
@@ -1146,10 +1146,26 @@
         line-height: 1.2;
       }
 
+      .giving-methods {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: 16px;
+        margin: 14px 0;
+      }
+
+      .giving-methods h5 {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin: 0 0 6px;
+        font-size: 1rem;
+        line-height: 1.5;
+      }
+
       .giving-steps {
         display: grid;
         gap: 10px;
-        margin: 14px 0;
+        margin: 0;
         padding: 0;
         list-style: none;
         line-height: 1.45;
@@ -1172,6 +1188,25 @@
         color: var(--ink);
         font-size: 0.8rem;
         font-weight: 800;
+      }
+
+      .giving-check {
+        display: grid;
+        align-content: start;
+        gap: 4px;
+        padding-inline-start: 16px;
+        border-inline-start: 1px solid rgba(255, 255, 255, 0.18);
+        font-size: 0.92rem;
+        line-height: 1.5;
+      }
+
+      .giving-check h5 {
+        margin-bottom: 2px;
+      }
+
+      .giving-check svg {
+        flex: none;
+        color: var(--gold);
       }
 
       .giving-panel .giving-tax-note,
@@ -1933,11 +1968,26 @@
         }
       }
 
-      @media (max-width: 720px) {
+      @media (max-width: 900px) {
         .giving-panel {
           grid-template-columns: minmax(0, 1fr);
         }
+      }
 
+      @media (max-width: 540px) {
+        .giving-methods {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .giving-check {
+          padding-inline-start: 0;
+          padding-top: 12px;
+          border-inline-start: 0;
+          border-top: 1px solid rgba(255, 255, 255, 0.18);
+        }
+      }
+
+      @media (max-width: 720px) {
         .testimonial-carousel {
           gap: 14px;
         }
